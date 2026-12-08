@@ -341,9 +341,6 @@
                         "name": "GatewayAPIManagementMode"
                     },
                     {
-                        "name": "GatewayAPIWithoutOLM"
-                    },
-                    {
                         "name": "IngressComponentRouteLabels"
                     },
                     {

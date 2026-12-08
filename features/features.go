@@ -957,14 +957,6 @@ var (
 							enable(inDevPreviewNoUpgrade(), inTechPreviewNoUpgrade()).
 							mustRegister()
 
-	FeatureGateGatewayAPIWithoutOLM = newFeatureGate("GatewayAPIWithoutOLM").
-					reportProblemsToJiraComponent("Routing").
-					contactPerson("miciah").
-					productScope(ocpSpecific).
-					enhancementPR("https://github.com/openshift/enhancements/pull/1933").
-					enable(inDefault(), inOKD(), inDevPreviewNoUpgrade(), inTechPreviewNoUpgrade()).
-					mustRegister()
-
 	FeatureGateGatewayAPIManagementMode = newFeatureGate("GatewayAPIManagementMode").
 						reportProblemsToJiraComponent("Routing").
 						contactPerson("miciah").

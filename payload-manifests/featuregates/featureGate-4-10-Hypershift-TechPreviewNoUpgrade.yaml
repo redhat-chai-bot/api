@@ -277,9 +277,6 @@
                         "name": "GatewayAPIManagementMode"
                     },
                     {
-                        "name": "GatewayAPIWithoutOLM"
-                    },
-                    {
                         "name": "GenericWorkload"
                     },
                     {
